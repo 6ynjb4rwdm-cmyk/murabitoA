@@ -39802,6 +39802,12 @@
   letter-spacing: 0.1em;
   margin-bottom: 1.2rem;
 }
+.modal-role {
+  font-size: 0.9rem;
+  color: var(--ink);
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+}
 .modal-desc {
   font-size: 0.9rem;
   color: var(--ink-dim);
@@ -40399,6 +40405,9 @@ document.querySelectorAll('.member-card').forEach(card => {
     document.getElementById('modalName').textContent = card.querySelector('.member-name').textContent;
     const grads = card.querySelectorAll('.member-grad');
     document.getElementById('modalGrad').innerHTML = Array.from(grads).map(g => g.textContent).join('<br>');
+    const roles = Array.from(card.querySelectorAll('p:not([class])'));
+document.getElementById('modalRole').innerHTML = roles.map(r => r.textContent).join('<br>');
+document.getElementById('modalDesc').textContent = card.querySelector('.member-desc').textContent;
     document.getElementById('modalDesc').textContent = card.querySelector('.member-desc').textContent;
     const tags = card.querySelectorAll('.tag');
     const tagsEl = document.getElementById('modalTags');
@@ -40462,6 +40471,7 @@ document.querySelectorAll('.member-card, .article-card, .stat-box').forEach(el =
     <div class="modal-avatar" id="modalAvatar"></div>
     <div class="modal-name" id="modalName"></div>
     <div class="modal-grad" id="modalGrad"></div>
+    <div class="modal-role" id="modalRole"></div>
     <p class="modal-desc" id="modalDesc"></p>
     <div class="modal-tags" id="modalTags"></div>
   </div>
