@@ -851,6 +851,16 @@
   line-height: 1.8;
   margin-bottom: 1.2rem;
 }
+  .modal-roles {
+  margin-bottom: 1.2rem;
+}
+.modal-roles p {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent2);
+  line-height: 1.7;
+}
 .modal-tags {
   display: flex;
   flex-wrap: wrap;
@@ -1442,6 +1452,9 @@ document.querySelectorAll('.member-card').forEach(card => {
     document.getElementById('modalName').textContent = card.querySelector('.member-name').textContent;
     const grads = card.querySelectorAll('.member-grad');
     document.getElementById('modalGrad').innerHTML = Array.from(grads).map(g => g.textContent).join('<br>');
+    const roles = card.querySelectorAll('p:not(.member-desc)');
+document.getElementById('modalRoles').innerHTML =
+  Array.from(roles).map(r => `<p>${r.textContent}</p>`).join('');
     document.getElementById('modalDesc').textContent = card.querySelector('.member-desc').textContent;
     const tags = card.querySelectorAll('.tag');
     const tagsEl = document.getElementById('modalTags');
