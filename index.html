@@ -75,18 +75,17 @@
 
   .nav-links {
     display: flex;
-    gap: 1.4rem;
+    gap: 2rem;
     list-style: none;
   }
 
   .nav-links a {
     font-family: 'Space Mono', monospace;
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
     text-transform: uppercase;
     color: var(--ink-dim);
-    text-decoration: none;
-    white-space: nowrap; 
+    text-decoration: none; 
     transition: color 0.3s;
   }
   .nav-links a:hover { color: var(--accent); }
@@ -980,7 +979,7 @@
   .mobile-menu a:hover { color: var(--accent); }
 
   /* ── RESPONSIVE ── */
-@media (max-width: 1360px), (hover: none) and (pointer: coarse) {
+@media (max-width: 1280px), (hover: none) and (pointer: coarse) {
   nav { padding: 1rem 1.5rem; }
   .nav-links { display: none; }
   .hamburger { display: flex; }
@@ -1004,7 +1003,7 @@
 
 <!-- NAV -->
 <a href="#hero" class="nav-logo">
-  <img src="murabitonewlogo1.png" style="height:32px; vertical-align:middle; margin-right:16px;">
+  <img src="murabitonewlogo1.png" style="height:32px; vertical-align:middle; margin-right:8px;">
   村人A
 </a>
   <ul class="nav-links">
